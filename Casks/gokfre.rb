@@ -1,14 +1,14 @@
 cask "gokfre" do
   on_arm do
     version "1.0.1"
-    sha256 "9f357d7454888e6de70ae59c6c6dd9f252f9b358bf2849a6691870d7d1c0b6af"
+    sha256 "137163ee2f8d538958613d73bd38fe20f2034bc85cbf54b707e939ad60751264"
 
-    url "https://github.com/adrinand/gokfre/releases/download/v#{version}-rc/Gokfre-#{version}-rc-arm64.dmg"
+    url "https://github.com/adrinand/gokfre/releases/download/v#{version}/Gokfre-#{version}-arm64.dmg"
   end
 
   on_intel do
-    version "1.0.0"
-    sha256 "f0941ab29223fff25fc64f0efb7582f71c0f40df257cfab23e814de2ce421286"
+    version "1.0.1"
+    sha256 "aa516917ed004c97c1c65dfa9514ba8ae52ed64de3ef067e4ceef4fc0fafb104"
 
     url "https://github.com/adrinand/gokfre/releases/download/v#{version}/Gokfre-#{version}-x86_64.dmg"
   end
